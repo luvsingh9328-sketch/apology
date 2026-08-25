@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Okay... Listen 🥺</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- MUSIC CONTROL -->
+<div id="musicPlayer">
+
+    <button id="musicToggle">
+        🎵
+    </button>
+
+    <span id="musicStatus">
+        Music
+    </span>
+
+</div>
+
+    <div class="cat2-page">
+
+        <div class="floating-doodle">⭐</div>
+        <div class="floating-doodle two">💗</div>
+        <div class="floating-doodle three">✨</div>
+
+        <div class="cat2-card">
+
+            <div class="tiny-note">
+                🚨 IMPORTANT NOTICE 🚨
+            </div>
+
+            <h1>
+                Okay...<br>
+                <span>listen to me 🥺</span>
+            </h1>
+
+            <img 
+                src="images/cat2.jpg"
+                alt="Cute animal"
+                class="cat2-image"
+            >
+
+            <p class="cat2-text">
+                I have prepared<br>
+                <b>three extremely important excuses.</b>
+            </p>
+
+            <div class="excuse-buttons">
+
+                <button class="excuseBtn" data-message="I was being stupid. My brain clearly took a holiday.
+                Haa mene kuch bhi kar diya jo mujhe nhi karna chahiye tha par mera motive aapko hurt karne ka nhi tha 🧠✈️">
+                    🧠 Excuse #1
+                </button>
+
+                <button class="excuseBtn" data-message="I officially accept that I messed up. No arguments.
+                PAR ME SAB THIK KARNA CHATHA THA MUJHE LAGA ISS HOPE SE KII AAP SMJHOGE.PAR ME HII GLT NIKAL GYA WAPIS 
+                MENE HII SAB KHRB KAR DIYA. 😭">
+                    🙇 Excuse #2
+                </button>
+
+                <button class="excuseBtn" data-message="Okay okay... the real reason is simply that I'm sorrry yrr
+                i am just trying to fix everything plss sorry yrr 🥺">
+                    🥺 Excuse #3
+                </button>
+
+            </div>
+
+            <div id="excuseMessage"></div>
+
+            <button id="secretBtn">
+    🎁 Wait... what's this?
+</button>
+
+<div id="secretSurprise">
+
+    <div class="lockEmoji">🔐</div>
+
+    <h2>SECRET LOCKED!</h2>
+
+    <p>
+        Hmm... you need to find
+        <b>3 tiny hearts</b> hiding on this page. 💗
+    </p>
+
+    <p id="heartCounter">
+        Hearts found: 0 / 3
+    </p>
+
+    <div class="hiddenHeart heartOne">💗</div>
+    <div class="hiddenHeart heartTwo">💗</div>
+    <div class="hiddenHeart heartThree">💗</div>
+
+    <div id="secretUnlocked">
+
+        <div class="unlockEmoji">🎉🐱</div>
+
+        <h2>
+            SECRET UNLOCKED!
+        </h2>
+
+        <p>
+            You found all three! 🥹
+        </p>
+
+        <p>
+            Okay... you really do deserve
+            the next part. 💗
+        </p>
+
+        <button id="openSecretBtn">
+            💗 Open my secret
+        </button>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+    <audio id="backgroundMusic" loop preload="auto">
+    <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Box 💗</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= MUSIC ================= -->
+    <div id="musicPlayer">
+        <button id="musicToggle">🎵</button>
+        <span id="musicStatus">Music</span>
+    </div>
+
+
+    <!-- ================= MEMORY PAGE ================= -->
+    <div class="memory-page">
+
+        <div class="memory-floats" aria-hidden="true"></div>
+
+        <div class="memory-doodle">⭐</div>
+        <div class="memory-doodle two">💗</div>
+        <div class="memory-doodle three">🧸</div>
+
+
+        <div class="memory-box">
+
+            <div class="box-emoji">🎁</div>
+
+            <h1>
+                Wait...<br>
+                <span>I found something.</span>
+            </h1>
+
+            <p class="memory-intro">
+                It's a tiny box of things<br>
+                I wanted you to see.
+            </p>
+
+
+            <!-- OPEN BOX -->
+            <button id="openBoxBtn">
+                🔓 Open the box
+            </button>
+
+
+            <!-- ================= MEMORY CARDS ================= -->
+            <div id="memoryCards">
+
+
+                <!-- CARD 1 -->
+                <div class="memory-card" id="card1">
+
+                    <div class="card-number">01</div>
+
+                    <div class="card-icon">🐱</div>
+
+                    <h2>Thing #1</h2>
+
+                    <p>
+                        If saying sorry had a face,
+                        it would probably look like this cat.
+                        🥺
+                    </p>
+
+                    <button
+                        class="cardNextBtn"
+                        id="showMemory1Btn"
+                        data-next="card2">
+                        📸 Show me the memory
+                    </button>
+
+                    <div class="memory-photo" id="memoryPhoto1">
+
+                        <img
+                            src="images/things1.jpeg"
+                            alt="Memory 1">
+
+                        <button
+                            class="photoNextBtn"
+                            data-next="card2">
+                            Okay... next 👉
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 2 -->
+                <div class="memory-card" id="card2">
+
+                    <div class="card-number">02</div>
+
+                    <div class="card-icon">😂</div>
+
+                    <h2>Thing #2</h2>
+
+                    <p>
+                        I may have made a mistake...
+                        but I promise I never wanted
+                        to make you feel bad and hurt
+                        i am sorry hippo ji....🥺😭🥺
+                    </p>
+
+                    <button
+                        class="cardNextBtn"
+                        id="showMemory2Btn"
+                        data-next="card3">
+                        📸 Show me the memory
+                    </button>
+
+                    <div class="memory-photo" id="memoryPhoto2">
+
+                        <img
+                            src="images/things2.jpeg"
+                            alt="Memory 2">
+
+                        <button
+                            class="photoNextBtn"
+                            data-next="card3">
+                            One more 👀
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CARD 3 -->
+                <div class="memory-card" id="card3">
+
+                    <div class="card-number">03</div>
+
+                    <div class="card-icon">💌</div>
+
+                    <h2>Thing #3</h2>
+
+                    <p>
+                        Sometime sorry bolna sab thik nhi kardega 
+                        aur jo mene kiya vo maafi ke kaabil nhin hai 
+                        par yrr me suchii me thik karn chatha hu i am sorry.😭🥺
+                        
+                    </p>
+
+                    <button
+                        class="cardNextBtn"
+                        id="showMemory3Btn"
+                        data-next="final">
+                        📸 Show me the memory
+                    </button>
+
+                    <div class="memory-photo" id="memoryPhoto3">
+
+                        <img
+                            src="images/things3.jpeg"
+                            alt="Memory 3">
+
+                        <button
+                            class="photoNextBtn"
+                            data-next="final">
+                            Wait... there's more 🥺
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- ================= FINAL MEMORY ================= -->
+                <div id="finalMemory">
+
+                    <div class="final-emoji">🎀</div>
+
+                    <h2>
+                        Okay... I saved<br>
+                        one last thing.
+                    </h2>
+
+                    <p>
+                        And this one is actually important.
+                    </p>
+
+                    <button id="memoryNextBtn">
+                        💗 Show me
+                    </button>
+
+                </div>
+
+
+                <!-- ================= APOLOGY ================= -->
+                <div id="apologyReveal">
+
+                    <div class="apology-cat">
+                        🥺🐱
+                    </div>
+
+                    <h2>
+                        Okay... no more excuses.
+                    </h2>
+
+                    <p>
+                        I really am sorry. 💗
+                    </p>
+
+                    <p>
+                        HAA SORRY KEHNE SE KUCH THIK NHI HOTA GHERE GAW WAPIS THIK
+                        NAHI HOTE PAR ME APNI SAARI GLTI MAAN KAR SAB WAPIS PHELE JESA CHATHA THA😭😭☹️
+                         I know saying "sorry" is easy,
+                        but I genuinely wish I had handled
+                        things better.
+                    </p>
+
+                    <p class="small-apology">
+                        So here's my tiny cat-sized apology. 🐱
+                    </p>
+
+
+                    <!-- FORGIVE BUTTON -->
+                    <button id="forgiveBtn">
+                        🥺 Can we be okay?
+                    </button>
+
+
+                    <!-- ================= FINAL SURPRISE ================= -->
+                    <div id="finalSurprise">
+
+                        <div class="final-stars">
+                            ✨ 💗 ✨
+                        </div>
+
+                        <div class="final-envelope">
+                            💌
+                        </div>
+
+                        <h2>
+                            One last surprise...
+                        </h2>
+
+                        <p>
+                            You made it all the way here. 🥺
+                        </p>
+
+                        <p>
+                            So I kept one final thing just for you.
+                        </p>
+
+                        <button id="openFinalBtn">
+                            💗 Open it
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= MUSIC ================= -->
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- ================= SCRIPT ================= -->
+    <script src="script.js"></script>
+
+</body>
+</html>
